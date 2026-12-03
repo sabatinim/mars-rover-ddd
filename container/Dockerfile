@@ -1,4 +1,4 @@
-FROM python:3.10.3-slim-bullseye
+FROM python:3.10-slim-bookworm
 
 WORKDIR /code
 COPY ./requirements.txt /code/requirements.txt
